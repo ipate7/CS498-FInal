@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Raw Airbnb CSVs (kept locally, not committed)
+LosAngeles/
+Portland/
+Salem/
+SanDiego/
